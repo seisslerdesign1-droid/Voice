@@ -1,0 +1,4 @@
+Output/
+installer/uv.exe
+__pycache__/
+*.pyc
