@@ -31,6 +31,7 @@ Name: "C:\StimmwechselDaten"; Flags: uninsneveruninstall
 [Files]
 Source: "uv.exe"; DestDir: "{app}"; Flags: ignoreversion
 Source: "start.vbs"; DestDir: "{app}"; Flags: ignoreversion
+Source: "start.bat"; DestDir: "{app}"; Flags: ignoreversion
 Source: "prepare.vbs"; DestDir: "{app}"; Flags: ignoreversion
 Source: "..\app\*"; DestDir: "{app}\app"; Flags: ignoreversion recursesubdirs
 
